@@ -1,0 +1,14 @@
+{
+  "jobs": [
+    {
+      "id": "demo-job",
+      "status": "Complete",
+      "completion": 100
+    },
+    {
+      "id": "waiting-job",
+      "status": "Rendering",
+      "completion": 30
+    }
+  ]
+}

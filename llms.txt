@@ -1,0 +1,18 @@
+# UnlimitedBD Resolve Render Manager
+
+> Normalize Resolve render queue status and optionally enqueue one explicitly authorized render job in a dedicated scratch project.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Job state fixtures or active Resolve project; explicit scratch project, timeline and fresh destination directory for queue creation.
+
+Outputs: Conservative completion report, actual read-only queue observations, or one queued job identifier.
+
+Limits: Queue creation is an explicit operation; does not start, cancel or delete rendering. It uses the current format and codec; the operator must configure and verify these. No automatic retries after uncertain calls. No claim of unattended production render certification.
